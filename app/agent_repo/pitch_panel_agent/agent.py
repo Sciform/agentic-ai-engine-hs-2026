@@ -130,6 +130,9 @@ pitch_panel_agent = SequentialAgent(
     sub_agents=[market_analyst, investor_panel, debate, show_host, report_clerk],
 )
 
+# Exposed for `adk web app/agent_repo` and `adk eval`.
+root_agent = pitch_panel_agent
+
 
 # Display names and icons for the chat UI (one bubble per team member).
 MEMBERS: dict[str, dict] = {

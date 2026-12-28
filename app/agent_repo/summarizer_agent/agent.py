@@ -109,6 +109,9 @@ summarizer_agent = SequentialAgent(
     sub_agents=[summarizer, summary_critic],
 )
 
+# Exposed for `adk web app/agent_repo` and `adk eval`.
+root_agent = summarizer_agent
+
 
 # Display names and icons for the chat UI (one bubble per team member).
 MEMBERS: dict[str, dict] = {

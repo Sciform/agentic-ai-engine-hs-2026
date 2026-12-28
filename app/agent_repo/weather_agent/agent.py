@@ -21,3 +21,6 @@ weather_agent = LlmAgent(
     instruction=WEATHER_AGENT_INSTRUCTION,
     tools=[weather_mcp_toolset],
 )
+
+# Exposed for `adk web app/agent_repo` and `adk eval`.
+root_agent = weather_agent
